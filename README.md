@@ -105,8 +105,3 @@ Telegram: [t.me/SMOLTI](https://t.me/SMOLTI)
 Якщо програма стала вам у пригоді можете підтримати автора у програмі буду вдячний за підтримку 😊
 
 <img width="485" height="425" alt="Снимок экрана 2026-11-18 114754" src="https://github.com/user-attachments/assets/b0759137-2c14-4f9c-9bec-4dc19d68afe4" />
-
-Подяка:
-Якщо програма стала вам у пригоді можете підтримати автора у програмі буду вдячний за підтримку 😊
-
-<img width="485" height="425" alt="Снимок экрана 2026-11-18 114754" src="https://github.com/user-attachments/assets/b0759137-2c14-4f9c-9bec-4dc19d68afe4" />
