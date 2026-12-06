@@ -24,7 +24,7 @@
 - Автоматично вимикає ПК перед відключенням за вашою чергою (`1.1` … `6.2`).
 - Показує вікно-попередження з відліком, перш ніж вимкнути. У вас є час зберегти роботу. Показує сповіщення до відключення світла або завершення роботи windows залежить як налаштуєте
 - Працює в треї, запускається разом із Windows.
-- Підтримує **13 джерел графіків** для різних областей та міст (список нижче).
+- Підтримує **17 джерел графіків** для різних областей та міст (список нижче).
 - Захист від помилок: графік перевіряється повторно, а застарілі або непідтверджені дані не використовуються для вимкнення.
 - Зберігає останній відомий графік, тому працює і без інтернету.
 - Веде журнал подій та статистику відключень.
@@ -72,13 +72,17 @@
 | Полтавська | [yaroslav2901/OE_OUTAGE_DATA](https://github.com/yaroslav2901/OE_OUTAGE_DATA) |
 | Запорізька | [yaroslav2901/OE_OUTAGE_DATA](https://github.com/yaroslav2901/OE_OUTAGE_DATA) |
 | Житомирська | [yaroslav2901/OE_OUTAGE_DATA](https://github.com/yaroslav2901/OE_OUTAGE_DATA) |
-| м. Київ | [Baskerville42/outage-data-ua](https://github.com/Baskerville42/outage-data-ua) (MIT) |
-| Київська | [Baskerville42/outage-data-ua](https://github.com/Baskerville42/outage-data-ua) (MIT) |
-| Одеська | [Baskerville42/outage-data-ua](https://github.com/Baskerville42/outage-data-ua) (MIT) |
-| Дніпропетровська (ДТЕК) | [Baskerville42/outage-data-ua](https://github.com/Baskerville42/outage-data-ua) (MIT) |
+| Львівська | [yaroslav2901/OE_OUTAGE_DATA](https://github.com/yaroslav2901/OE_OUTAGE_DATA) |
+| Рівненська | [yaroslav2901/OE_OUTAGE_DATA](https://github.com/yaroslav2901/OE_OUTAGE_DATA) |
+| Івано-Франківська | [yaroslav2901/OE_OUTAGE_DATA](https://github.com/yaroslav2901/OE_OUTAGE_DATA) |
+| Закарпатська | [yaroslav2901/OE_OUTAGE_DATA](https://github.com/yaroslav2901/OE_OUTAGE_DATA) |
+| м. Київ | [uapowerguardkit/outage-data-ua](https://github.com/uapowerguardkit/outage-data-ua) (MIT) |
+| Київська | [uapowerguardkit/outage-data-ua](https://github.com/uapowerguardkit/outage-data-ua) (MIT) |
+| Одеська | [uapowerguardkit/outage-data-ua](https://github.com/uapowerguardkit/outage-data-ua) (MIT) |
+| Дніпропетровська (ДТЕК) | [uapowerguardkit/outage-data-ua](https://github.com/uapowerguardkit/outage-data-ua) (MIT) |
 | Дніпропетровська (ЦЕК) | [szheliab/DNIPRO_CEK_PARSER](https://github.com/szheliab/DNIPRO_CEK_PARSER) |
 
-Про ліцензії: автори `yaroslav2901/OE_OUTAGE_DATA` та `szheliab/DNIPRO_CEK_PARSER` ліцензію у своїх репозиторіях не вказали. Програма не копіює їхні тексти, лише читає опубліковані файли з даними та дає посилання на авторів.
+Про ліцензії: автор `szheliab/DNIPRO_CEK_PARSER` ліцензію у своєму репозиторії не вказав. Репозиторій `yaroslav2901/OE_OUTAGE_DATA` має власну ліцензію автора: потрібно вказувати джерело та дати доступ до чату автора для повідомлень про помилки в графіках — [t.me/OUTAGE_CHAT](https://t.me/OUTAGE_CHAT). Програма не копіює тексти авторів, лише читає опубліковані файли з даними та дає посилання на авторів.
 
 ---
 
@@ -96,6 +100,11 @@
 Telegram: [t.me/SMOLTI](https://t.me/SMOLTI)
 
 *Знайшли помилку або маєте ідею? Напишіть мені.*
+
+Подяка:
+Якщо програма стала вам у пригоді можете підтримати автора у програмі буду вдячний за підтримку 😊
+
+<img width="485" height="425" alt="Снимок экрана 2026-11-18 114754" src="https://github.com/user-attachments/assets/b0759137-2c14-4f9c-9bec-4dc19d68afe4" />
 
 Подяка:
 Якщо програма стала вам у пригоді можете підтримати автора у програмі буду вдячний за підтримку 😊
